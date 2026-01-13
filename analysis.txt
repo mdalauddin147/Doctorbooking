@@ -1,0 +1,12 @@
+Analyzing healthcares...                                        
+
+warning - Unused import: 'package:flutter/material.dart' - lib\admin_seeder_script.dart:1:8 - unused_import
+warning - Unused import: 'package:firebase_core/firebase_core.dart' - lib\admin_seeder_script.dart:2:8 - unused_import
+warning - Unused import: 'firebase_options.dart' - lib\admin_seeder_script.dart:5:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\admin_seeder_script.dart:13:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\admin_seeder_script.dart:24:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\admin_seeder_script.dart:38:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\admin_seeder_script.dart:55:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\admin_seeder_script.dart:56:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\admin_seeder_script.dart:58:5 - avoid_print
+

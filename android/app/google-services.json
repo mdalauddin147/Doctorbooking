@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "684420006150",
+    "project_id": "healthcares-74135",
+    "storage_bucket": "healthcares-74135.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684420006150:android:578a07a4430a0533f7de87",
+        "android_client_info": {
+          "package_name": "com.example.healthcares"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF8Ds-VN5SPUboSbe5R1toq-BuDebRGd0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
